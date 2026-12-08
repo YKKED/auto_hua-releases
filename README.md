@@ -20,10 +20,10 @@
 
 ### 2. 下载并打开软件
 
-从以下任一平台下载 **1.3.5 正式版**：
+从以下任一平台下载 **1.3.6 正式版**：
 
-- [GitHub](https://github.com/YKKED/auto_hua-releases/releases/tag/v1.3.5)
-- [GitCode](https://gitcode.com/m0_66990166/auto_hua-releases/releases/v1.3.5)
+- [GitHub](https://github.com/YKKED/auto_hua-releases/releases/tag/v1.3.6)
+- [GitCode](https://gitcode.com/m0_66990166/auto_hua-releases/releases/v1.3.6)
 
 下载 **auto_hua-portable.zip**。
 
@@ -45,7 +45,7 @@
 - **恶德花园**：先在游戏中转职为「倒吊之人」，解锁下表中的目标普通关卡。在软件「恶德花园」中勾选「刷勇者金币」或「刷宝石」，再勾选「加入队列」。
 - **月灵之森**：选择已解锁的「捕鱼关卡」，按需设置自动选炮、保留资源和运行上限，再勾选「加入队列」。标有「0 不限」的项目填 0 表示不限制该项。
 
-恶德花园只刷金币时，可自行选择地图；勾选刷宝石后，按地图顺序刷取。达到所选每日目标后等待次日继续。普通用户与 VIP 均按游戏显示的上限执行。
+恶德花园只刷金币时，可自行选择地图；勾选刷宝石后，可自定义地图顺序，支持一键倒序。达到所选每日目标后等待次日继续。普通用户与 VIP 均按游戏显示的上限执行。
 
 | 地图 | 需解锁关卡 |
 | --- | --- |
