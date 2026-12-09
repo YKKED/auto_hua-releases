@@ -20,10 +20,10 @@
 
 ### 2. 下载并打开软件
 
-从以下任一平台下载 **1.3.6 正式版**：
+从以下任一平台下载 **1.3.7 正式版**：
 
-- [GitHub](https://github.com/YKKED/auto_hua-releases/releases/tag/v1.3.6)
-- [GitCode](https://gitcode.com/m0_66990166/auto_hua-releases/releases/v1.3.6)
+- [GitHub](https://github.com/YKKED/auto_hua-releases/releases/tag/v1.3.7)
+- [GitCode](https://gitcode.com/m0_66990166/auto_hua-releases/releases/v1.3.7)
 
 下载 **auto_hua-portable.zip**。
 
